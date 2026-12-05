@@ -1,6 +1,6 @@
 <!-- 
 
-Enhanced single-file Next.js + TypeScript app (app/control-tower/page.tsx) with new enterprise features: simulated live telemetry (auto incrementing temp/time), interactive SVG temperature/humidity charts (including SLA band limit), invoice settlement ledger for freight & SLAs, CSV/JSON export for compliance, keyboard shortcuts (/ for search, ESC to close modals/drawers), and more robust state validation.
+Next.js + TypeScript app (app/control-tower/page.tsx) with new enterprise features: simulated live telemetry (auto incrementing temp/time), interactive SVG temperature/humidity charts (including SLA band limit), invoice settlement ledger for freight & SLAs, CSV/JSON export for compliance, keyboard shortcuts (/ for search, ESC to close modals/drawers). and more robust state validation.
 
 -->
 
